@@ -66,13 +66,9 @@ update @ 2025/10/20
 	
 	- enable CRC , Timer1 module
 	
-5. Need to use ICP tool , to programm boot loader project file (APROM_Bootloader.bin , Application code )
+5. Use ICP tool , to programm boot loader project file (APROM_Bootloader.bin)
 
-below is boot loader APROM setting and program APROM , config 
-
-![image](https://github.com/released/M031BSP_IAP_HID_APP_20K/blob/main/APROM_ICP.jpg)
-
-below is boot loader project , Config setting 
+below is boot loader project , Config bits setting (APROM with IAP)
 
 ![image](https://github.com/released/M031BSP_IAP_HID_APP_20K/blob/main/Config_Bits.jpg)
 
